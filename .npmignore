@@ -1,0 +1,32 @@
+# Source files
+src/
+test/
+examples/
+
+# Configuration files
+.kiro/
+tsconfig.json
+vitest.config.ts
+.gitignore
+.git/
+
+# Development files
+node_modules/
+coverage/
+*.log
+.DS_Store
+
+# Documentation (keep only README.md and LICENSE)
+.kiro/specs/
+CHANGELOG.md
+PUBLISHING.md
+MANUAL_PUBLISH_STEPS.md
+RELEASE_SUMMARY.md
+RESUMO_PUBLICACAO.md
+START_HERE.md
+QUICK_PUBLISH.bat
+QUICK_PUBLISH.sh
+
+# Test files
+*.test.ts
+*.spec.ts
